@@ -29,7 +29,7 @@ spec:
           app:
             image:
               repository: ollama/ollama
-              tag: 0.16.3@sha256:63f052826604a28a83795df1a66d9e364410c0b8d1357a62a885c62cef05cdbb
+              tag: 0.40.21@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd
             env:
               OLLAMA_HOST: 0.0.0.0:11434
               OLLAMA_MODELS: /models
